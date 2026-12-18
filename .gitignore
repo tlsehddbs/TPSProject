@@ -72,3 +72,24 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Local archives, credentials and generated files
+/TemplateBackup/
+/Config/User*.ini
+.env
+.env.*
+*.key
+*.pfx
+*.keystore
+__pycache__/
+*.pyc
+
+# IDE and OS files
+*.sln.DotSettings.user
+*.user
+*.userprefs
+*.log
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
